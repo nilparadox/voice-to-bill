@@ -1,0 +1,6 @@
+python-docx
+pandas
+rapidfuzz
+sounddevice
+numpy
+faster-whisper
